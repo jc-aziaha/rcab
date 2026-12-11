@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RCAB — Propositions de styles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      --font-serif: "Fraunces", Georgia, serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+  </style>
+</head>
+<body class="bg-neutral-100 text-neutral-900 antialiased">
+
+  <!-- Introduction -->
+  <header class="max-w-6xl mx-auto px-6 pt-14 pb-10">
+    <p class="text-sm font-medium text-neutral-500">RCAB TECHNOLOGIES — Maquette</p>
+    <h1 class="mt-2 text-3xl md:text-4xl font-semibold tracking-tight">Quatre directions de style</h1>
+    <p class="mt-3 max-w-2xl text-neutral-600">Chaque aperçu montre le haut de la page d'accueil, avec un contenu volontairement allégé. Toutes les propositions utilisent Poppins pour le texte. Choisissez un style, et je l'applique à tout le site.</p>
+    <nav class="mt-6 flex flex-wrap gap-2 text-sm">
+      <a href="#a" class="rounded-full bg-white px-4 py-2 shadow-sm hover:bg-neutral-50">A · Clair & aéré</a>
+      <a href="#b" class="rounded-full bg-white px-4 py-2 shadow-sm hover:bg-neutral-50">B · Chaleureux & humain</a>
+      <a href="#c" class="rounded-full bg-white px-4 py-2 shadow-sm hover:bg-neutral-50">C · Sombre & technique</a>
+      <a href="#d" class="rounded-full bg-white px-4 py-2 shadow-sm hover:bg-neutral-50">D · Institutionnel & rassurant</a>
+      <a href="#contenu" class="rounded-full bg-neutral-900 text-white px-4 py-2 hover:bg-neutral-700">Contenu allégé proposé</a>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 pb-20 space-y-16">
+
+    <!-- ============ A · CLAIR & AÉRÉ ============ -->
+    <section id="a" class="scroll-mt-6">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <p class="text-sm font-semibold text-neutral-500">Proposition A</p>
+          <h2 class="text-2xl font-semibold">Clair & aéré</h2>
+          <p class="text-neutral-600 text-sm max-w-xl">Beaucoup de blanc, peu d'éléments, une seule couleur d'accent vert sapin. Sobre et haut de gamme, centré sur l'essentiel.</p>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-full bg-white ring-1 ring-black/10" title="#FFFFFF"></span>
+          <span class="w-8 h-8 rounded-full bg-[#F4F5F2] ring-1 ring-black/10" title="#F4F5F2"></span>
+          <span class="w-8 h-8 rounded-full bg-[#0F5C4D]" title="#0F5C4D"></span>
+          <span class="w-8 h-8 rounded-full bg-[#1A1D1C]" title="#1A1D1C"></span>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-xl ring-1 ring-black/5 bg-white">
+        <div class="flex items-center justify-between px-10 py-6">
+          <span class="font-semibold tracking-tight text-[#1A1D1C]">rcab<span class="text-[#0F5C4D]">.</span>tech</span>
+          <nav class="hidden md:flex gap-8 text-sm text-neutral-500"><span class="text-[#1A1D1C]">Accueil</span><span>Services ▾</span><span>FAQ</span><span>Contact</span></nav>
+          <span class="text-sm font-medium text-[#0F5C4D]">Nous contacter →</span>
+        </div>
+        <div class="px-10 pt-16 pb-20 grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h3 class="text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1] text-[#1A1D1C]">Formez vos équipes aux technologies d'aujourd'hui.</h3>
+            <p class="mt-6 text-neutral-500 leading-relaxed max-w-md">Formations, interventions en entreprise et matériel informatique, réunis chez un seul partenaire.</p>
+            <div class="mt-8 flex gap-3">
+              <span class="rounded-full bg-[#0F5C4D] text-white px-6 py-3 text-sm font-medium">Voir les formations</span>
+              <span class="rounded-full px-6 py-3 text-sm font-medium text-[#1A1D1C] ring-1 ring-neutral-200">Demander un devis</span>
+            </div>
+          </div>
+          <div class="aspect-[4/3] rounded-2xl bg-[#F4F5F2] grid place-items-center text-neutral-400 text-sm">[ Photo : formateur avec un groupe ]</div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-px bg-neutral-100 border-t border-neutral-100">
+          <div class="bg-white p-8"><p class="text-xs font-medium text-[#0F5C4D]">01</p><p class="mt-3 font-semibold">Formations</p><p class="mt-1 text-sm text-neutral-500">Du code au déploiement.</p></div>
+          <div class="bg-white p-8"><p class="text-xs font-medium text-[#0F5C4D]">02</p><p class="mt-3 font-semibold">Interventions</p><p class="mt-1 text-sm text-neutral-500">Dans vos équipes.</p></div>
+          <div class="bg-white p-8"><p class="text-xs font-medium text-[#0F5C4D]">03</p><p class="mt-3 font-semibold">Matériel</p><p class="mt-1 text-sm text-neutral-500">Postes prêts à l'emploi.</p></div>
+        </div>
+      </div>
+      <p class="mt-3 text-sm text-neutral-500"><strong class="text-neutral-700">Animations GSAP :</strong> fondus lents et discrets, léger décalage des éléments au défilement.</p>
+    </section>
+
+    <!-- ============ B · CHALEUREUX & HUMAIN ============ -->
+    <section id="b" class="scroll-mt-6">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <p class="text-sm font-semibold text-neutral-500">Proposition B</p>
+          <h2 class="text-2xl font-semibold">Chaleureux & humain</h2>
+          <p class="text-neutral-600 text-sm max-w-xl">Tons sable, terracotta et vert olive, formes arrondies, titres avec une touche serif en italique. Met en avant la pédagogie et la proximité.</p>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-full bg-[#F6EFE6] ring-1 ring-black/10" title="#F6EFE6"></span>
+          <span class="w-8 h-8 rounded-full bg-[#D9653B]" title="#D9653B"></span>
+          <span class="w-8 h-8 rounded-full bg-[#4F5D2F]" title="#4F5D2F"></span>
+          <span class="w-8 h-8 rounded-full bg-[#2B2118]" title="#2B2118"></span>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-xl ring-1 ring-black/5 bg-[#F6EFE6] text-[#2B2118]">
+        <div class="flex items-center justify-between px-10 py-6">
+          <span class="font-semibold">RCAB <span class="font-serif italic font-normal text-[#D9653B]">technologies</span></span>
+          <nav class="hidden md:flex gap-8 text-sm text-[#2B2118]/70"><span class="text-[#2B2118]">Accueil</span><span>Services ▾</span><span>FAQ</span><span>Contact</span></nav>
+          <span class="rounded-full bg-[#2B2118] text-[#F6EFE6] px-5 py-2 text-sm">Contact</span>
+        </div>
+        <div class="px-10 pt-12 pb-16 grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <span class="inline-block rounded-full bg-[#4F5D2F]/10 text-[#4F5D2F] px-4 py-1.5 text-xs font-medium">Formations · Interventions · Matériel</span>
+            <h3 class="mt-6 text-4xl md:text-5xl font-semibold leading-[1.1]">Apprendre le code, <span class="font-serif italic font-normal text-[#D9653B]">à votre rythme</span>, avec des pros.</h3>
+            <p class="mt-6 text-[#2B2118]/70 leading-relaxed max-w-md">Des formateurs qui développent au quotidien, des groupes à taille humaine et un accompagnement de bout en bout.</p>
+            <div class="mt-8 flex gap-3">
+              <span class="rounded-full bg-[#D9653B] text-white px-6 py-3 text-sm font-medium">Découvrir les formations</span>
+              <span class="rounded-full px-6 py-3 text-sm font-medium ring-1 ring-[#2B2118]/20">Parler à un conseiller</span>
+            </div>
+          </div>
+          <div class="relative h-72">
+            <div class="absolute right-6 top-0 w-60 h-60 rounded-[45%_55%_60%_40%] bg-[#D9653B]/80"></div>
+            <div class="absolute left-4 bottom-0 w-48 h-48 rounded-[60%_40%_45%_55%] bg-[#4F5D2F]/80"></div>
+            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-56 rounded-2xl bg-white p-4 shadow-lg text-sm">
+              <p class="font-medium">Prochaine session</p>
+              <p class="text-[#2B2118]/60">Développement FrontEnd · React</p>
+              <p class="mt-3 text-xs rounded-full bg-[#F6EFE6] inline-block px-3 py-1">Places disponibles</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4 px-10 pb-10">
+          <div class="rounded-2xl bg-white p-6"><p class="font-serif italic text-2xl text-[#D9653B]">Former</p><p class="mt-2 text-sm text-[#2B2118]/70">7 parcours techniques.</p></div>
+          <div class="rounded-2xl bg-white p-6"><p class="font-serif italic text-2xl text-[#4F5D2F]">Accompagner</p><p class="mt-2 text-sm text-[#2B2118]/70">Interventions sur mesure.</p></div>
+          <div class="rounded-2xl bg-white p-6"><p class="font-serif italic text-2xl text-[#2B2118]">Équiper</p><p class="mt-2 text-sm text-[#2B2118]/70">Ordinateurs & accessoires.</p></div>
+        </div>
+      </div>
+      <p class="mt-3 text-sm text-neutral-500"><strong class="text-neutral-700">Animations GSAP :</strong> formes organiques qui flottent doucement, cartes qui rebondissent légèrement à l'apparition.</p>
+    </section>
+
+    <!-- ============ C · SOMBRE & TECHNIQUE ============ -->
+    <section id="c" class="scroll-mt-6">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <p class="text-sm font-semibold text-neutral-500">Proposition C</p>
+          <h2 class="text-2xl font-semibold">Sombre & technique</h2>
+          <p class="text-neutral-600 text-sm max-w-xl">Fond presque noir, accent vert citron, quelques clins d'œil au code (police mono, terminal). Parle directement aux développeurs.</p>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-full bg-[#0C0E10]" title="#0C0E10"></span>
+          <span class="w-8 h-8 rounded-full bg-[#16191D]" title="#16191D"></span>
+          <span class="w-8 h-8 rounded-full bg-[#C8F031]" title="#C8F031"></span>
+          <span class="w-8 h-8 rounded-full bg-[#E8EAED] ring-1 ring-black/10" title="#E8EAED"></span>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-xl bg-[#0C0E10] text-[#E8EAED]">
+        <div class="flex items-center justify-between px-10 py-6 border-b border-white/5">
+          <span class="font-mono text-sm"><span class="text-[#C8F031]">~/</span>rcab</span>
+          <nav class="hidden md:flex gap-8 text-sm text-white/50"><span class="text-white">Accueil</span><span>Services ▾</span><span>FAQ</span><span>Contact</span></nav>
+          <span class="rounded-md bg-[#C8F031] text-[#0C0E10] px-4 py-2 text-sm font-medium">Devis</span>
+        </div>
+        <div class="px-10 pt-16 pb-16 grid md:grid-cols-5 gap-10 items-center">
+          <div class="md:col-span-3">
+            <p class="font-mono text-xs text-[#C8F031]">// formations · interventions · matériel</p>
+            <h3 class="mt-4 text-4xl md:text-5xl font-semibold leading-[1.1] tracking-tight">Du premier <span class="text-[#C8F031]">commit</span><br>à la mise en production.</h3>
+            <p class="mt-6 text-white/55 leading-relaxed max-w-md">Formations pratiques, accompagnement de vos équipes et postes de travail prêts pour le développement.</p>
+            <div class="mt-8 flex gap-3">
+              <span class="rounded-md bg-[#C8F031] text-[#0C0E10] px-6 py-3 text-sm font-medium">Explorer les parcours</span>
+              <span class="rounded-md px-6 py-3 text-sm font-medium ring-1 ring-white/15">Nous écrire</span>
+            </div>
+          </div>
+          <div class="md:col-span-2 rounded-xl bg-[#16191D] ring-1 ring-white/5 p-5 font-mono text-xs leading-6 text-white/70">
+            <p><span class="text-[#C8F031]">$</span> rcab --services</p>
+            <p class="text-white/40">→ formations      <span class="text-[#C8F031]">7 parcours</span></p>
+            <p class="text-white/40">→ interventions   <span class="text-[#C8F031]">sur site / distance</span></p>
+            <p class="text-white/40">→ matériel        <span class="text-[#C8F031]">PC & accessoires</span></p>
+            <p><span class="text-[#C8F031]">$</span> <span class="inline-block w-2 h-3.5 bg-[#C8F031] align-middle"></span></p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-px bg-white/5 border-t border-white/5">
+          <div class="bg-[#0C0E10] p-8"><p class="font-mono text-xs text-[#C8F031]">01</p><p class="mt-3 font-medium">Formations</p><p class="mt-1 text-sm text-white/50">Front, back, data, DevOps, IA.</p></div>
+          <div class="bg-[#0C0E10] p-8"><p class="font-mono text-xs text-[#C8F031]">02</p><p class="mt-3 font-medium">Interventions</p><p class="mt-1 text-sm text-white/50">Audit, CI/CD, Claude Code.</p></div>
+          <div class="bg-[#0C0E10] p-8"><p class="font-mono text-xs text-[#C8F031]">03</p><p class="mt-3 font-medium">Matériel</p><p class="mt-1 text-sm text-white/50">Postes dev prêts à l'emploi.</p></div>
+        </div>
+      </div>
+      <p class="mt-3 text-sm text-neutral-500"><strong class="text-neutral-700">Animations GSAP :</strong> texte qui s'écrit comme dans un terminal, lueur qui suit la souris, apparitions nettes et rapides.</p>
+    </section>
+
+    <!-- ============ D · INSTITUTIONNEL & RASSURANT ============ -->
+    <section id="d" class="scroll-mt-6">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <p class="text-sm font-semibold text-neutral-500">Proposition D</p>
+          <h2 class="text-2xl font-semibold">Institutionnel & rassurant</h2>
+          <p class="text-neutral-600 text-sm max-w-xl">Blanc, bleu marine et une touche de jaune. Structure claire, codes d'un organisme de formation sérieux. Idéal pour convaincre des entreprises.</p>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-full bg-white ring-1 ring-black/10" title="#FFFFFF"></span>
+          <span class="w-8 h-8 rounded-full bg-[#EEF2F7] ring-1 ring-black/10" title="#EEF2F7"></span>
+          <span class="w-8 h-8 rounded-full bg-[#0B2545]" title="#0B2545"></span>
+          <span class="w-8 h-8 rounded-full bg-[#F5B82E]" title="#F5B82E"></span>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-xl ring-1 ring-black/5 bg-white text-[#0B2545]">
+        <div class="bg-[#0B2545] text-white/70 text-xs px-10 py-2 flex justify-between"><span>contact@rcab-technologies.fr</span><span>Formations éligibles au financement</span></div>
+        <div class="flex items-center justify-between px-10 py-5 border-b border-[#EEF2F7]">
+          <span class="flex items-center gap-2 font-semibold"><span class="w-8 h-8 rounded-lg bg-[#0B2545] text-[#F5B82E] grid place-items-center text-sm font-bold">R</span>RCAB Technologies</span>
+          <nav class="hidden md:flex gap-8 text-sm text-[#0B2545]/60"><span class="text-[#0B2545] font-medium">Accueil</span><span>Services ▾</span><span>FAQ</span><span>Contact</span></nav>
+          <span class="rounded-lg bg-[#F5B82E] text-[#0B2545] px-5 py-2.5 text-sm font-semibold">Demander un devis</span>
+        </div>
+        <div class="bg-[#EEF2F7] px-10 pt-14 pb-16 grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h3 class="text-4xl md:text-5xl font-bold leading-[1.1]">Votre partenaire pour la montée en compétences numérique.</h3>
+            <p class="mt-6 text-[#0B2545]/70 leading-relaxed max-w-md">Formations certifiantes, interventions en entreprise et fourniture de matériel informatique.</p>
+            <div class="mt-8 flex gap-3">
+              <span class="rounded-lg bg-[#0B2545] text-white px-6 py-3 text-sm font-semibold">Nos formations</span>
+              <span class="rounded-lg bg-white px-6 py-3 text-sm font-semibold ring-1 ring-[#0B2545]/10">Être rappelé</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-3xl font-bold">7</p><p class="text-sm text-[#0B2545]/60">parcours</p></div>
+            <div class="rounded-xl bg-white p-5 shadow-sm"><p class="text-3xl font-bold">48 h</p><p class="text-sm text-[#0B2545]/60">pour un devis</p></div>
+            <div class="col-span-2 rounded-xl bg-[#0B2545] text-white p-5"><p class="text-sm text-white/60">Sur site ou à distance</p><p class="font-semibold">Inter et intra-entreprise</p></div>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 px-10 py-10">
+          <div class="border-t-4 border-[#F5B82E] pt-4"><p class="font-semibold">Formations</p><p class="mt-1 text-sm text-[#0B2545]/60">Développement, data, DevOps, IA.</p></div>
+          <div class="border-t-4 border-[#0B2545] pt-4"><p class="font-semibold">Interventions</p><p class="mt-1 text-sm text-[#0B2545]/60">Audit et accompagnement.</p></div>
+          <div class="border-t-4 border-[#0B2545]/30 pt-4"><p class="font-semibold">Matériel</p><p class="mt-1 text-sm text-[#0B2545]/60">Ordinateurs et accessoires.</p></div>
+        </div>
+      </div>
+      <p class="mt-3 text-sm text-neutral-500"><strong class="text-neutral-700">Animations GSAP :</strong> sobres, avec chiffres animés, cartes qui glissent en douceur et soulignements progressifs.</p>
+    </section>
+
+    <!-- ============ CONTENU ALLÉGÉ ============ -->
+    <section id="contenu" class="scroll-mt-6 rounded-2xl bg-white p-8 md:p-10 shadow-sm">
+      <h2 class="text-2xl font-semibold">Contenu allégé proposé (quel que soit le style)</h2>
+      <p class="mt-2 text-neutral-600 max-w-2xl">Moins de sections, des textes plus courts, et le détail réservé à la page Services.</p>
+      <div class="mt-8 grid md:grid-cols-4 gap-6 text-sm">
+        <div>
+          <p class="font-semibold">Accueil</p>
+          <ol class="mt-3 space-y-1.5 text-neutral-600 list-decimal list-inside">
+            <li>Bandeau d'accueil (titre + 2 boutons)</li>
+            <li>Les 3 services, une ligne chacun</li>
+            <li>3 raisons de nous choisir</li>
+            <li>Appel au contact</li>
+          </ol>
+          <p class="mt-3 text-neutral-400">Retiré : bandeau défilant, tableau du programme, chiffres, manifeste.</p>
+        </div>
+        <div>
+          <p class="font-semibold">Services</p>
+          <ol class="mt-3 space-y-1.5 text-neutral-600 list-decimal list-inside">
+            <li>Introduction courte</li>
+            <li>Formations : 7 cartes compactes (titre, 1 phrase, technologies)</li>
+            <li>Interventions : 4 points</li>
+            <li>Matériel : 4 catégories</li>
+          </ol>
+        </div>
+        <div>
+          <p class="font-semibold">FAQ</p>
+          <ol class="mt-3 space-y-1.5 text-neutral-600 list-decimal list-inside">
+            <li>8 questions essentielles, sans catégories</li>
+            <li>Lien vers le contact</li>
+          </ol>
+        </div>
+        <div>
+          <p class="font-semibold">Contact</p>
+          <ol class="mt-3 space-y-1.5 text-neutral-600 list-decimal list-inside">
+            <li>Coordonnées</li>
+            <li>Formulaire court : nom, email, type de demande, message</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

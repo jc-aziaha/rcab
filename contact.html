@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — RCAB Technologies</title>
+  <meta name="description" content="Contactez RCAB Technologies pour une formation, une intervention en entreprise ou un devis matériel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      --color-navy: #0B2545;
+      --color-navy-light: #13315C;
+      --color-mist: #EEF2F7;
+      --color-gold: #F5B82E;
+      --color-gold-dark: #E3A417;
+    }
+    @layer components {
+      .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors; }
+      .btn-gold { @apply bg-gold text-navy hover:bg-gold-dark; }
+      .flabel { @apply block text-sm font-medium text-navy; }
+      .field { @apply mt-1.5 block w-full rounded-lg border border-navy/15 bg-white px-4 py-3 text-navy placeholder:text-navy/35 outline-none transition focus:border-navy focus:ring-4 focus:ring-gold/30; }
+    }
+  </style>
+</head>
+<body data-page="contact" class="bg-white text-navy antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- EN-TÊTE -->
+    <section class="relative overflow-hidden bg-mist">
+      <div class="pointer-events-none absolute inset-0 opacity-60 [background-image:radial-gradient(rgba(11,37,69,.12)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_left,black,transparent_70%)]"></div>
+      <div class="pointer-events-none absolute -top-40 -right-40 w-[520px] h-[520px] rounded-full bg-gold/20 blur-3xl"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-32 lg:pt-20 lg:pb-40 grid lg:grid-cols-12 gap-12 items-center">
+        <div data-hero class="lg:col-span-7">
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.1] tracking-tight">Parlons de <span class="relative whitespace-nowrap"><span class="relative z-10">votre projet</span><span data-highlight class="absolute left-0 right-0 bottom-1 h-3.5 sm:h-4 rounded-sm bg-gold/70"></span></span>.</h1>
+          <p class="mt-6 text-lg text-navy/70 max-w-lg">Formation, intervention ou équipement : un premier échange suffit pour cerner votre besoin. Nous vous répondons sous 48 h.</p>
+          <p class="mt-8 flex items-center gap-3 text-sm text-navy/70">
+            <span class="relative flex w-3 h-3"><span class="absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-60 animate-ping"></span><span class="relative w-3 h-3 rounded-full bg-green-500"></span></span>
+            Joignables du lundi au vendredi, de 9 h à 18 h
+          </p>
+        </div>
+        <div data-hero-side class="lg:col-span-5 space-y-4">
+          <a href="tel:+33666528336" class="group flex items-center gap-4 rounded-2xl bg-navy text-white p-5 shadow-xl shadow-navy/20 transition-transform hover:-translate-y-1">
+            <span class="w-12 h-12 shrink-0 rounded-xl bg-gold text-navy grid place-items-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg></span>
+            <span><span class="block text-sm text-white/60">Appelez-nous</span><span class="block text-lg font-semibold">+33 6 66 52 83 36</span></span><svg class="ml-auto w-5 h-5 opacity-50 transition-transform group-hover:translate-x-1 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="mailto:contact@rcab-technologies.fr" class="group flex items-center gap-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-navy/5 transition-transform hover:-translate-y-1">
+            <span class="w-12 h-12 shrink-0 rounded-xl bg-gold/25 text-navy grid place-items-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg></span>
+            <span><span class="block text-sm text-navy/50">Écrivez-nous</span><span class="block font-semibold">contact@rcab-technologies.fr</span></span><svg class="ml-auto w-5 h-5 opacity-50 transition-transform group-hover:translate-x-1 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=11+Avenue+Romain+Rolland+93200+Saint-Denis" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-navy/5 transition-transform hover:-translate-y-1">
+            <span class="w-12 h-12 shrink-0 rounded-xl bg-gold/25 text-navy grid place-items-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg></span>
+            <span><span class="block text-sm text-navy/50">Adresse</span><span class="block font-semibold">11 Avenue Romain Rolland<br>93200 Saint-Denis</span></span><svg class="ml-auto w-5 h-5 opacity-50 transition-transform group-hover:translate-x-1 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAIRE -->
+    <section class="relative -mt-20 lg:-mt-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div data-reveal class="rounded-2xl bg-white shadow-2xl shadow-navy/10 ring-1 ring-navy/5 overflow-hidden grid lg:grid-cols-5">
+        <aside class="lg:col-span-2 bg-navy text-white p-8 md:p-10">
+          <h2 class="text-xl font-bold">Comment ça se passe ?</h2>
+          <ol class="mt-8">
+            <li class="relative flex gap-4 pb-8"><span class="absolute left-[19px] top-11 bottom-0 w-px bg-white/15"></span><span class="relative w-10 h-10 shrink-0 rounded-full bg-gold text-navy grid place-items-center font-bold">1</span><div><p class="font-semibold">Vous nous écrivez</p><p class="mt-1 text-sm text-white/60">Décrivez votre besoin en quelques lignes.</p></div></li>
+            <li class="relative flex gap-4 pb-8"><span class="absolute left-[19px] top-11 bottom-0 w-px bg-white/15"></span><span class="relative w-10 h-10 shrink-0 rounded-full bg-gold text-navy grid place-items-center font-bold">2</span><div><p class="font-semibold">Nous vous rappelons</p><p class="mt-1 text-sm text-white/60">Sous 48 h, pour préciser vos objectifs.</p></div></li>
+            <li class="relative flex gap-4 "><span class="relative w-10 h-10 shrink-0 rounded-full bg-gold text-navy grid place-items-center font-bold">3</span><div><p class="font-semibold">Vous recevez une proposition</p><p class="mt-1 text-sm text-white/60">Programme ou devis détaillé, sans engagement.</p></div></li>
+          </ol>
+        </aside>
+      <form id="contact-form" class="lg:col-span-3 p-8 md:p-10 grid sm:grid-cols-2 gap-6" novalidate>
+        <div class="sm:col-span-2">
+          <h2 class="text-2xl font-bold">Envoyez-nous un message</h2>
+          <p class="mt-1 text-sm text-navy/60">Les champs marqués d'un * sont obligatoires.</p>
+        </div>
+        <div><label for="nom" class="flabel">Nom complet *</label><input id="nom" name="nom" required class="field" placeholder="Jean Dupont"></div>
+        <div><label for="email" class="flabel">Email *</label><input id="email" name="email" type="email" required class="field" placeholder="vous@entreprise.fr"></div>
+        <div class="sm:col-span-2">
+          <label for="type" class="flabel">Votre demande concerne *</label>
+          <select id="type" name="type" required class="field cursor-pointer">
+            <option value="formation">Une formation</option>
+            <option value="intervention">Une intervention en entreprise</option>
+            <option value="vente">L'achat de matériel</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="message" class="flabel">Message *</label>
+          <textarea id="message" name="message" rows="5" required class="field resize-none" placeholder="Décrivez votre besoin…"></textarea>
+        </div>
+        <label class="sm:col-span-2 flex items-start gap-3 text-sm text-navy/60 cursor-pointer">
+          <input type="checkbox" required class="mt-1 w-4 h-4 accent-navy">
+          J'accepte que mes données soient utilisées pour traiter ma demande.
+        </label>
+        <div class="sm:col-span-2 flex flex-wrap items-center gap-4">
+          <button type="submit" class="btn btn-gold px-8">Envoyer la demande</button>
+          <p id="form-msg" class="hidden text-sm font-medium" role="status"></p>
+        </div>
+      </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/anim.js"></script>
+  <script>
+    // Pré-remplissage depuis la page Services (?type=... ou ?formation=...)
+    const params = new URLSearchParams(location.search);
+    const type = document.getElementById("type");
+    const message = document.getElementById("message");
+    const t = params.get("type");
+    if (t && type.querySelector(`option[value="${CSS.escape(t)}"]`)) type.value = t;
+    const f = params.get("formation");
+    if (f === "claude-code") message.value = "Je souhaite des informations sur la formation Workflows d'automatisation avec Claude Code.";
+
+    // Maquette : validation côté client, aucun envoi réel
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const msg = document.getElementById("form-msg");
+      msg.classList.remove("hidden");
+      if (!form.checkValidity()) {
+        msg.className = "text-sm font-medium text-red-600";
+        msg.textContent = "Merci de remplir les champs obligatoires (*).";
+        return;
+      }
+      msg.className = "text-sm font-medium text-green-700";
+      msg.textContent = "Merci, votre demande a bien été envoyée (maquette).";
+      form.reset();
+    });
+  </script>
+</body>
+</html>

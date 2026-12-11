@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RCAB Technologies — Formations, interventions & matériel informatique</title>
+  <meta name="description" content="RCAB Technologies : formations en développement, interventions techniques en entreprise et vente d'ordinateurs et accessoires.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      --color-navy: #0B2545;
+      --color-navy-light: #13315C;
+      --color-mist: #EEF2F7;
+      --color-gold: #F5B82E;
+      --color-gold-dark: #E3A417;
+    }
+    @layer components {
+      .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors; }
+      .btn-gold { @apply bg-gold text-navy hover:bg-gold-dark; }
+      .btn-navy { @apply bg-navy text-white hover:bg-navy-light; }
+      .btn-light { @apply bg-white text-navy ring-1 ring-navy/10 hover:ring-navy/30; }
+      .eyebrow { @apply text-xs font-semibold uppercase tracking-wider text-navy/50; }
+      .title { @apply mt-2 text-3xl md:text-4xl font-bold text-navy; }
+      .bar { @apply mt-4 block h-1 w-14 rounded-full bg-gold; }
+    }
+  </style>
+</head>
+<body data-page="home" class="bg-white text-navy antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- BANDEAU D'ACCUEIL -->
+    <section class="relative overflow-hidden bg-mist">
+      <!-- Décor : grille de points et halo -->
+      <div class="pointer-events-none absolute inset-0 opacity-60 [background-image:radial-gradient(rgba(11,37,69,.12)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_left,black,transparent_70%)]"></div>
+      <div class="pointer-events-none absolute -top-40 -right-40 w-[520px] h-[520px] rounded-full bg-gold/20 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 lg:pt-20 lg:pb-28 grid lg:grid-cols-12 gap-14 items-center">
+        <div data-hero class="lg:col-span-6">
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.6rem] font-bold leading-[1.1] tracking-tight">
+            Faites grandir les
+            <span class="relative whitespace-nowrap">
+              <span class="relative z-10">compétences</span>
+              <span data-highlight class="absolute left-0 right-0 bottom-1 h-3.5 sm:h-4 rounded-sm bg-gold/70"></span>
+            </span>
+            numériques de vos équipes.
+          </h1>
+          <p class="mt-6 text-lg text-navy/70 max-w-lg">Formations en développement, interventions dans vos projets et matériel informatique adapté : un seul partenaire, de l'apprentissage à la production.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="services.html#formations" class="btn btn-navy px-7 py-3.5">Découvrir nos formations</a>
+            <a href="contact.html" class="btn btn-light px-7 py-3.5">Demander un devis</a>
+          </div>
+          <ul class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-navy/70">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>Sur site ou à distance</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>Inter et intra-entreprise</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>Devis sous 48 h</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-6 relative">
+          <!-- Formes décoratives derrière la photo -->
+          <div data-hero-deco class="absolute -bottom-6 -left-6 w-40 h-40 rounded-2xl bg-gold"></div>
+          <div data-hero-deco class="absolute -top-8 -right-8 w-36 h-36 [background-image:radial-gradient(#0B2545_1.6px,transparent_1.6px)] [background-size:14px_14px] opacity-40"></div>
+
+          <figure data-hero-img class="relative rounded-2xl overflow-hidden shadow-2xl shadow-navy/20 aspect-[4/3.4]">
+            <img
+              src="https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=1200&q=80&auto=format&fit=crop"
+              srcset="https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=700&q=80&auto=format&fit=crop 700w,
+                      https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=1200&q=80&auto=format&fit=crop 1200w,
+                      https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=1800&q=80&auto=format&fit=crop 1800w"
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              alt="Deux développeurs travaillant sur du code devant leurs écrans"
+              class="w-full h-full object-cover" fetchpriority="high">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/40 via-transparent to-transparent"></div>
+          </figure>
+
+          <!-- Cartes flottantes -->
+          <div data-float class="absolute -left-4 sm:-left-10 bottom-10 rounded-xl bg-white p-4 pr-6 shadow-xl flex items-center gap-4">
+            <span class="w-11 h-11 rounded-lg bg-navy text-gold grid place-items-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342"/></svg>
+            </span>
+            <div>
+              <p class="text-2xl font-bold leading-none"><span data-count="7">7</span> parcours</p>
+              <p class="mt-1 text-xs text-navy/60">du FrontEnd au DevOps</p>
+            </div>
+          </div>
+          <div data-float class="hidden sm:block absolute -right-6 top-8 rounded-xl bg-navy text-white p-4 shadow-xl max-w-[220px]">
+            <p class="flex items-center gap-2 text-xs font-semibold text-gold"><span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>Nouvelle formation</p>
+            <p class="mt-1.5 text-sm font-medium leading-snug">Workflows d'automatisation avec Claude Code</p>
+          </div>
+
+          <p class="relative mt-3 text-right text-[11px] text-navy/40">Photo : Compagnons / Unsplash</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOS SERVICES -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <h2 data-reveal class="text-3xl md:text-[2.6rem] font-bold leading-tight max-w-2xl">Former, accompagner, équiper. <span class="text-navy/35">Trois métiers au service de vos équipes.</span></h2>
+        <a data-reveal href="services.html" class="group inline-flex items-center gap-2 font-semibold shrink-0">Tous nos services
+          <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div data-services class="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <a href="services.html#formations" data-service class="group relative block h-[460px] lg:h-[520px] rounded-2xl overflow-hidden bg-navy text-white shadow-xl shadow-navy/15">
+          <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=900&q=75&auto=format&fit=crop" alt="Formateur présentant au tableau devant des participants avec ordinateurs portables" loading="lazy" data-service-img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/75 to-navy/5"></div>
+          <div class="absolute inset-0 bg-navy/0 group-hover:bg-navy/25 transition-colors duration-500"></div>
+          <div class="absolute top-5 left-5 right-5 flex items-center justify-between">
+            <span class="w-12 h-12 rounded-xl bg-gold text-navy grid place-items-center shadow-lg transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342"/></svg></span>
+            <span class="text-sm font-semibold text-white/70">01</span>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <span data-service-line class="block h-1 w-12 rounded-full bg-gold transition-all duration-500 group-hover:w-24"></span>
+            <h3 class="mt-4 text-2xl font-bold">Formations</h3>
+            <p class="mt-2 text-white/75 leading-relaxed">Sept parcours pratiques, de l'algorithmique au déploiement continu.</p>
+            <div class="grid grid-rows-[1fr] lg:grid-rows-[0fr] lg:group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500">
+              <ul class="overflow-hidden flex flex-wrap gap-2 pt-4"><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Front & Back</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Bases de données</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Docker · CI/CD</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Claude Code</li></ul>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-3 font-semibold">
+              <span class="w-10 h-10 rounded-full bg-white text-navy grid place-items-center transition-all duration-300 group-hover:bg-gold group-hover:translate-x-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>Voir les formations
+            </span>
+          </div>
+          <span class="absolute bottom-2 right-3 text-[10px] text-white/40">Photo : Austin Distel / Unsplash</span>
+        </a>
+        <a href="services.html#interventions" data-service class="group relative block h-[460px] lg:h-[520px] rounded-2xl overflow-hidden bg-navy text-white shadow-xl shadow-navy/15">
+          <img src="https://images.unsplash.com/photo-1581091877018-dac6a371d50f?w=900&q=75&auto=format&fit=crop" alt="Deux collègues échangeant devant un tableau blanc" loading="lazy" data-service-img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/75 to-navy/5"></div>
+          <div class="absolute inset-0 bg-navy/0 group-hover:bg-navy/25 transition-colors duration-500"></div>
+          <div class="absolute top-5 left-5 right-5 flex items-center justify-between">
+            <span class="w-12 h-12 rounded-xl bg-gold text-navy grid place-items-center shadow-lg transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0"/></svg></span>
+            <span class="text-sm font-semibold text-white/70">02</span>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <span data-service-line class="block h-1 w-12 rounded-full bg-gold transition-all duration-500 group-hover:w-24"></span>
+            <h3 class="mt-4 text-2xl font-bold">Interventions en entreprise</h3>
+            <p class="mt-2 text-white/75 leading-relaxed">Nous rejoignons vos équipes, sur site ou à distance, pour faire avancer vos projets.</p>
+            <div class="grid grid-rows-[1fr] lg:grid-rows-[0fr] lg:group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500">
+              <ul class="overflow-hidden flex flex-wrap gap-2 pt-4"><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Audit</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">DevOps & CI/CD</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">IA en équipe</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Formation intra</li></ul>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-3 font-semibold">
+              <span class="w-10 h-10 rounded-full bg-white text-navy grid place-items-center transition-all duration-300 group-hover:bg-gold group-hover:translate-x-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>Voir les interventions
+            </span>
+          </div>
+          <span class="absolute bottom-2 right-3 text-[10px] text-white/40">Photo : ThisisEngineering / Unsplash</span>
+        </a>
+        <a href="services.html#materiel" data-service class="group relative block h-[460px] lg:h-[520px] rounded-2xl overflow-hidden bg-navy text-white shadow-xl shadow-navy/15">
+          <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=900&q=75&auto=format&fit=crop" alt="Clavier et souris sans fil sur un bureau jaune" loading="lazy" data-service-img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/75 to-navy/5"></div>
+          <div class="absolute inset-0 bg-navy/0 group-hover:bg-navy/25 transition-colors duration-500"></div>
+          <div class="absolute top-5 left-5 right-5 flex items-center justify-between">
+            <span class="w-12 h-12 rounded-xl bg-gold text-navy grid place-items-center shadow-lg transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25"/></svg></span>
+            <span class="text-sm font-semibold text-white/70">03</span>
+          </div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <span data-service-line class="block h-1 w-12 rounded-full bg-gold transition-all duration-500 group-hover:w-24"></span>
+            <h3 class="mt-4 text-2xl font-bold">Ordinateurs & accessoires</h3>
+            <p class="mt-2 text-white/75 leading-relaxed">Des postes adaptés à vos usages, livrés configurés et prêts à l'emploi.</p>
+            <div class="grid grid-rows-[1fr] lg:grid-rows-[0fr] lg:group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500">
+              <ul class="overflow-hidden flex flex-wrap gap-2 pt-4"><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Portables</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Fixes</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Écrans</li><li class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/15">Accessoires</li></ul>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-3 font-semibold">
+              <span class="w-10 h-10 rounded-full bg-white text-navy grid place-items-center transition-all duration-300 group-hover:bg-gold group-hover:translate-x-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>Voir le matériel
+            </span>
+          </div>
+          <span class="absolute bottom-2 right-3 text-[10px] text-white/40">Photo : Amy Hirschi / Unsplash</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- POURQUOI NOUS -->
+    <section class="bg-mist">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 grid lg:grid-cols-3 gap-12 items-start">
+        <div data-reveal>
+          <h2 class="text-3xl md:text-[2.6rem] font-bold leading-tight">Ce qui fait <span class="relative whitespace-nowrap"><span class="relative z-10">la différence</span><span data-underline class="absolute left-0 right-0 bottom-0.5 h-3 rounded-sm bg-gold/70"></span></span></h2>
+          <p class="mt-5 text-navy/60">Une approche concrète, pensée pour que vos équipes appliquent dès le lendemain ce qu'elles ont appris.</p>
+        </div>
+        <div class="lg:col-span-2 grid sm:grid-cols-3 gap-6">
+          <div data-reveal class="rounded-xl bg-white p-6 shadow-sm">
+            <span class="w-10 h-10 rounded-lg bg-gold/20 text-navy grid place-items-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg></span>
+            <h3 class="mt-4 font-semibold">Formateurs praticiens</h3>
+            <p class="mt-2 text-sm text-navy/60">Des développeurs qui utilisent au quotidien ce qu'ils enseignent.</p>
+          </div>
+          <div data-reveal class="rounded-xl bg-white p-6 shadow-sm">
+            <span class="w-10 h-10 rounded-lg bg-gold/20 text-navy grid place-items-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/></svg></span>
+            <h3 class="mt-4 font-semibold">Sur mesure</h3>
+            <p class="mt-2 text-sm text-navy/60">Des programmes adaptés au niveau et à la stack de vos équipes.</p>
+          </div>
+          <div data-reveal class="rounded-xl bg-white p-6 shadow-sm">
+            <span class="w-10 h-10 rounded-lg bg-gold/20 text-navy grid place-items-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></span>
+            <h3 class="mt-4 font-semibold">Orienté pratique</h3>
+            <p class="mt-2 text-sm text-navy/60">Chaque module se termine par un projet concret.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPEL AU CONTACT -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div data-reveal class="rounded-2xl bg-navy px-8 py-12 md:px-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-white">Un projet de formation ou d'équipement ?</h2>
+          <p class="mt-2 text-white/60">Décrivez votre besoin, nous vous répondons sous 48 h.</p>
+        </div>
+        <a href="contact.html" class="btn btn-gold shrink-0">Demander un devis</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/anim.js"></script>
+</body>
+</html>

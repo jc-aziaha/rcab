@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — RCAB Technologies</title>
+  <meta name="description" content="Questions fréquentes sur les formations, interventions et la vente de matériel de RCAB Technologies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      --color-navy: #0B2545;
+      --color-navy-light: #13315C;
+      --color-mist: #EEF2F7;
+      --color-gold: #F5B82E;
+      --color-gold-dark: #E3A417;
+    }
+    @layer base { html { scroll-padding-top: 96px; } }
+    @layer components {
+      .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors; }
+      .btn-gold { @apply bg-gold text-navy hover:bg-gold-dark; }
+      .btn-navy { @apply bg-navy text-white hover:bg-navy-light; }
+      .faq-q { @apply w-full flex items-center justify-between gap-6 py-5 text-left font-semibold text-navy; }
+      .faq-i { @apply w-8 h-8 shrink-0 rounded-full bg-mist grid place-items-center transition-colors; }
+      .faq-i svg { @apply w-4 h-4 transition-transform duration-300; }
+      .faq-item.open .faq-i { @apply bg-gold; }
+      .faq-item.open .faq-i svg { @apply rotate-45; }
+      .faq-a { @apply h-0 overflow-hidden; }
+      .faq-a p { @apply pb-6 pr-14 text-navy/60 leading-relaxed; }
+    }
+  </style>
+</head>
+<body data-page="faq" class="bg-white text-navy antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="relative overflow-hidden bg-mist">
+      <div class="pointer-events-none absolute inset-0 opacity-60 [background-image:radial-gradient(rgba(11,37,69,.12)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_left,black,transparent_70%)]"></div>
+      <div class="pointer-events-none absolute -top-40 -right-40 w-[520px] h-[520px] rounded-full bg-gold/20 blur-3xl"></div>
+      <button type="button" data-float data-topic="prérequis" class="hidden lg:flex absolute left-[6%] top-16 items-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium shadow-lg ring-1 ring-navy/5 hover:ring-gold transition-shadow"><span class="w-6 h-6 rounded-md bg-gold/30 grid place-items-center text-xs font-bold">?</span>Quels prérequis ?</button>
+      <button type="button" data-float data-topic="durée" class="hidden lg:flex absolute left-[10%] bottom-20 items-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium shadow-lg ring-1 ring-navy/5 hover:ring-gold transition-shadow"><span class="w-6 h-6 rounded-md bg-gold/30 grid place-items-center text-xs font-bold">?</span>Combien de temps ?</button>
+      <button type="button" data-float data-topic="distance" class="hidden lg:flex absolute right-[7%] top-24 items-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium shadow-lg ring-1 ring-navy/5 hover:ring-gold transition-shadow"><span class="w-6 h-6 rounded-md bg-gold/30 grid place-items-center text-xs font-bold">?</span>À distance ?</button>
+      <button type="button" data-float data-topic="configuré" class="hidden lg:flex absolute right-[11%] bottom-16 items-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium shadow-lg ring-1 ring-navy/5 hover:ring-gold transition-shadow"><span class="w-6 h-6 rounded-md bg-gold/30 grid place-items-center text-xs font-bold">?</span>Matériel configuré ?</button>
+      <div data-hero class="relative max-w-3xl mx-auto px-4 sm:px-6 text-center pt-16 pb-20 lg:pt-24 lg:pb-24">
+        <span class="mx-auto w-14 h-14 rounded-2xl bg-navy text-gold grid place-items-center text-2xl font-bold shadow-lg">?</span>
+        <h1 class="mt-6 text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.1] tracking-tight">Une question ? <span class="relative whitespace-nowrap"><span class="relative z-10">On vous répond.</span><span data-highlight class="absolute left-0 right-0 bottom-1 h-3.5 sm:h-4 rounded-sm bg-gold/70"></span></span></h1>
+        <p class="mt-5 text-lg text-navy/70">Retrouvez les réponses aux questions les plus fréquentes, ou cherchez directement un sujet.</p>
+        <label class="mt-9 relative block max-w-xl mx-auto">
+          <span class="sr-only">Rechercher une question</span>
+          <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-navy/40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.2-5.2M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+          <input id="faq-search" type="search" autocomplete="off" placeholder="Rechercher : prérequis, durée, matériel…" class="w-full rounded-xl bg-white pl-12 pr-4 py-4 text-navy shadow-lg shadow-navy/5 ring-1 ring-navy/10 outline-none focus:ring-2 focus:ring-gold placeholder:text-navy/35">
+        </label>
+        <div class="mt-4 flex flex-wrap justify-center gap-2"><button type="button" data-topic="prérequis" class="rounded-full bg-white px-4 py-1.5 text-sm text-navy/70 ring-1 ring-navy/10 hover:ring-gold hover:text-navy transition">Prérequis</button><button type="button" data-topic="distance" class="rounded-full bg-white px-4 py-1.5 text-sm text-navy/70 ring-1 ring-navy/10 hover:ring-gold hover:text-navy transition">À distance</button><button type="button" data-topic="durée" class="rounded-full bg-white px-4 py-1.5 text-sm text-navy/70 ring-1 ring-navy/10 hover:ring-gold hover:text-navy transition">Durée</button><button type="button" data-topic="matériel" class="rounded-full bg-white px-4 py-1.5 text-sm text-navy/70 ring-1 ring-navy/10 hover:ring-gold hover:text-navy transition">Matériel</button><button type="button" data-topic="tarif" class="rounded-full bg-white px-4 py-1.5 text-sm text-navy/70 ring-1 ring-navy/10 hover:ring-gold hover:text-navy transition">Tarifs</button></div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid lg:grid-cols-3 gap-12">
+      <div id="faq-list" class="lg:col-span-2 divide-y divide-mist border-y border-mist">
+        <p id="faq-empty" class="hidden py-12 text-center text-navy/60">Aucune question ne correspond à votre recherche. <a href="contact.html" class="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4">Posez-la-nous directement</a>.</p>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Que propose RCAB Technologies ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Des formations en développement, des interventions techniques en entreprise et la vente d'ordinateurs et d'accessoires.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Faut-il des prérequis pour suivre une formation ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>La formation Algorithmique est ouverte aux débutants. Pour les autres, un échange préalable permet de vérifier votre niveau et de vous orienter.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Les formations se font-elles à distance ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Oui, sur site, à distance ou en format hybride, selon votre préférence.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Quelle est la durée d'une formation ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>De quelques jours pour un module ciblé à plusieurs semaines pour un parcours complet. Nous l'adaptons à vos objectifs.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Comment se déroule une intervention en entreprise ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Après un premier échange, nous vous envoyons un programme et un devis sous 48 h. L'intervention se termine par un bilan et la remise des livrables.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Quel matériel vendez-vous ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Des ordinateurs portables et de bureau, des écrans, des périphériques et des accessoires, pour un poste ou un parc complet.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Le matériel est-il livré configuré ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Oui, sur demande, les postes sont livrés prêts à l'emploi avec vos logiciels et outils de développement installés.</p></div>
+        </div>
+        <div class="faq-item" data-reveal>
+          <button class="faq-q" aria-expanded="false">Comment obtenir un tarif ?<span class="faq-i"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="faq-a"><p>Les tarifs dépendent de la formation, du format ou du matériel choisi. Remplissez le formulaire de contact pour recevoir un devis personnalisé.</p></div>
+        </div>
+      </div>
+
+      <aside data-reveal class="self-start rounded-2xl bg-navy p-8 text-white lg:sticky lg:top-28">
+        <h2 class="text-xl font-bold">Vous ne trouvez pas votre réponse ?</h2>
+        <p class="mt-2 text-white/60">Notre équipe vous répond sous 48 h.</p>
+        <a href="contact.html" class="mt-6 btn btn-gold w-full">Nous contacter</a>
+      </aside>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/anim.js"></script>
+  <script>
+    // Accordéon : une question ouverte à la fois, animée avec GSAP si disponible
+    const items = document.querySelectorAll(".faq-item");
+    const motion = window.gsap && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const toggle = (item, open) => {
+      const panel = item.querySelector(".faq-a");
+      item.classList.toggle("open", open);
+      item.querySelector(".faq-q").setAttribute("aria-expanded", String(open));
+      if (motion) gsap.to(panel, { height: open ? "auto" : 0, duration: 0.4, ease: "power2.out" });
+      else panel.style.height = open ? "auto" : "0";
+    };
+    items.forEach((item) =>
+      item.querySelector(".faq-q").addEventListener("click", () => {
+        const willOpen = !item.classList.contains("open");
+        items.forEach((o) => { if (o !== item && o.classList.contains("open")) toggle(o, false); });
+        toggle(item, willOpen);
+      })
+    );
+    toggle(items[0], true);
+
+    // Recherche dans la FAQ (insensible aux accents et à la casse)
+    const norm = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const search = document.getElementById("faq-search");
+    const empty = document.getElementById("faq-empty");
+    const filter = () => {
+      const q = norm(search.value.trim());
+      let shown = 0;
+      items.forEach((item) => {
+        const match = !q || norm(item.textContent).includes(q);
+        item.style.display = match ? "" : "none";
+        if (match) { shown++; if (window.gsap) gsap.set(item, { opacity: 1, y: 0 }); }
+      });
+      empty.classList.toggle("hidden", shown > 0);
+    };
+    search.addEventListener("input", filter);
+    document.querySelectorAll("[data-topic]").forEach((b) =>
+      b.addEventListener("click", () => {
+        search.value = b.dataset.topic;
+        filter();
+        document.getElementById("faq-list").scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+    );
+  </script>
+</body>
+</html>
