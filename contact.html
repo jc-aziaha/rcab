@@ -7,11 +7,12 @@
   <meta name="description" content="Contactez RCAB Technologies pour une formation, une intervention en entreprise ou un devis matériel.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style type="text/tailwindcss">
     @theme {
       --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      --font-logo: "Pacifico", cursive;
       --color-navy: #0B2545;
       --color-navy-light: #13315C;
       --color-mist: #EEF2F7;
@@ -117,7 +118,8 @@
     const t = params.get("type");
     if (t && type.querySelector(`option[value="${CSS.escape(t)}"]`)) type.value = t;
     const f = params.get("formation");
-    if (f === "claude-code") message.value = "Je souhaite des informations sur la formation Workflows d'automatisation avec Claude Code.";
+    const noms = { algorithmique: "Algorithmique", backend: "Développement BackEnd", frontend: "Développement FrontEnd", bdd: "Bases de données", docker: "Conteneurisation (Docker)", cicd: "Versioning & CI/CD", "claude-code": "Workflows d'automatisation avec Claude Code" };
+    if (noms[f]) { type.value = "formation"; message.value = `Je souhaite des informations sur la formation ${noms[f]}.`; }
 
     // Maquette : validation côté client, aucun envoi réel
     document.getElementById("contact-form").addEventListener("submit", (e) => {
